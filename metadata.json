@@ -1,0 +1,7 @@
+{
+  "name": "Velvet & Vanilla - Artisan Dessert Boutique",
+  "description": "A premium, responsive e-commerce platform for an artisan dessert business featuring a shopping cart, product management, and AI-powered flavor recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
